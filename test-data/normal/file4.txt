@@ -1,0 +1,3 @@
+Normal file 1
+Low priority content
+Should NOT replicate

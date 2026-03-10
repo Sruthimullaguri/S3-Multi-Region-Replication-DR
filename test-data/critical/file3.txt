@@ -1,0 +1,3 @@
+Critical file 3
+Used for delete marker replication testing
+Business impact: HIGH

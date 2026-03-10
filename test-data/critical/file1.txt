@@ -1,0 +1,4 @@
+Critical file 1
+Purpose: Disaster Recovery validation
+Region: us-east-1
+Must replicate to eu-west-1

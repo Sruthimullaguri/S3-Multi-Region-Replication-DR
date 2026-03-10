@@ -1,0 +1,3 @@
+Critical file 2
+Contains important application data
+Replication required under 15 minutes

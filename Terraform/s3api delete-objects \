@@ -1,0 +1,10 @@
+{
+    "Deleted": [
+        {
+            "Key": "critical/file1.txt",
+            "VersionId": "jbASh8HOjpbKtZghVvRqJAjchKXpdROr",
+            "DeleteMarker": true,
+            "DeleteMarkerVersionId": "jbASh8HOjpbKtZghVvRqJAjchKXpdROr"
+        }
+    ]
+}

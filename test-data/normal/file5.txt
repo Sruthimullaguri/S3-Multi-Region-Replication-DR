@@ -1,0 +1,3 @@
+Normal file 2
+Used to validate replication filtering
+Remain only in primary region
